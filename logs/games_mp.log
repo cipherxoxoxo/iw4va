@@ -1,0 +1,138 @@
+  0:00 ------------------------------------------------------------
+  0:00 InitGame
+  0:07 J;208ab3a71b4b0e70;2;eterea last
+  0:12 J;bot0;0;/dev/../
+  0:12 J;bot1;1;/dev/console
+  0:12 J;bot2;3;/dev/full
+  0:12 J;bot3;4;/dev/random
+  0:13 J;bot4;5;/dev/sdb
+  0:36 D;208ab3a71b4b0e70;2;axis;eterea last;bot2;3;allies;/dev/full;m40a3_mp;91;MOD_RIFLE_BULLET;right_arm_upper
+  0:43 D;bot2;3;allies;/dev/full;208ab3a71b4b0e70;2;axis;eterea last;cheytac_fmj_mp;64;MOD_RIFLE_BULLET;right_leg_lower
+  0:46 D;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/console;m4_silencer_mp;19;MOD_RIFLE_BULLET;torso_upper
+  0:46 D;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/console;m4_silencer_mp;19;MOD_RIFLE_BULLET;neck
+  0:46 D;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/console;m4_silencer_mp;26;MOD_HEAD_SHOT;head
+  0:47 D;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/console;m4_silencer_mp;20;MOD_RIFLE_BULLET;torso_upper
+  0:48 K;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/console;m4_silencer_mp;20;MOD_RIFLE_BULLET;right_arm_lower
+  0:59 ShutdownGame:
+  0:59 ------------------------------------------------------------
+  0:59 ------------------------------------------------------------
+  0:59 InitGame
+  0:59 J;bot4;5;/dev/sdb
+  0:59 J;bot3;4;/dev/random
+  0:59 J;bot2;3;/dev/full
+  0:59 J;208ab3a71b4b0e70;2;eterea last
+  0:59 J;bot1;1;/dev/console
+  0:59 J;bot0;0;/dev/../
+  1:15 D;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/console;m4_silencer_mp;18;MOD_RIFLE_BULLET;torso_lower
+  1:15 D;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/console;m4_silencer_mp;18;MOD_RIFLE_BULLET;torso_lower
+  1:16 D;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/console;m4_silencer_mp;18;MOD_RIFLE_BULLET;torso_lower
+  1:16 D;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/console;m4_silencer_mp;18;MOD_RIFLE_BULLET;torso_lower
+  1:16 D;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/console;m4_silencer_mp;18;MOD_RIFLE_BULLET;torso_lower
+  1:16 K;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/console;m4_silencer_mp;18;MOD_RIFLE_BULLET;torso_lower
+  1:32 ShutdownGame:
+  1:32 ------------------------------------------------------------
+  1:32 ------------------------------------------------------------
+  1:32 InitGame
+  1:32 J;bot4;5;/dev/sdb
+  1:32 J;bot3;4;/dev/random
+  1:32 J;bot2;3;/dev/full
+  1:32 J;208ab3a71b4b0e70;2;eterea last
+  1:32 J;bot1;1;/dev/console
+  1:32 J;bot0;0;/dev/../
+  2:12 D;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/console;striker_mp;18;MOD_PISTOL_BULLET;left_leg_upper
+  2:12 D;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/console;striker_mp;18;MOD_PISTOL_BULLET;torso_lower
+  2:12 D;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/console;striker_mp;22;MOD_PISTOL_BULLET;left_arm_lower
+  2:12 D;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/console;striker_mp;21;MOD_PISTOL_BULLET;torso_lower
+  2:13 K;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/console;striker_mp;24;MOD_PISTOL_BULLET;left_arm_upper
+  2:28 ShutdownGame:
+  2:28 ------------------------------------------------------------
+  2:28 ------------------------------------------------------------
+  2:28 InitGame
+  2:29 J;bot4;5;/dev/sdb
+  2:29 J;bot3;4;/dev/random
+  2:29 J;bot2;3;/dev/full
+  2:29 J;208ab3a71b4b0e70;2;eterea last
+  2:29 J;bot1;1;/dev/console
+  2:29 J;bot0;0;/dev/../
+  2:48 D;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/console;m4_silencer_mp;18;MOD_RIFLE_BULLET;right_leg_upper
+  2:48 D;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/console;m4_silencer_mp;18;MOD_RIFLE_BULLET;right_leg_upper
+  2:48 D;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/console;m4_silencer_mp;18;MOD_RIFLE_BULLET;torso_lower
+  2:48 D;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/console;m4_silencer_mp;18;MOD_RIFLE_BULLET;torso_lower
+  2:49 D;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/console;m4_silencer_mp;18;MOD_RIFLE_BULLET;torso_upper
+  2:52 K;208ab3a71b4b0e70;2;axis;eterea last;bot2;3;allies;/dev/full;m40a3_mp;147;MOD_RIFLE_BULLET;torso_upper
+  3:16 ExitLevel: executed
+  3:16 ShutdownGame:
+  3:16 ------------------------------------------------------------
+  0:00 ------------------------------------------------------------
+  0:00 InitGame
+  0:04 J;208ab3a71b4b0e70;2;eterea last
+  0:16 J;bot0;0;/dev/sr0
+  0:16 J;bot1;1;/dev/tty0
+  0:16 J;bot2;3;/dev/urandom
+  0:17 J;bot3;4;Diamante
+  0:17 J;bot4;5;Doctor
+  0:54 D;bot0;0;allies;/dev/sr0;bot0;0;allies;/dev/sr0;concussion_grenade_mp;1;MOD_GRENADE_SPLASH;none
+  1:06 K;bot4;5;allies;Doctor;208ab3a71b4b0e70;2;axis;eterea last;cheytac_fmj_mp;700;MOD_RIFLE_BULLET;none
+  1:07 K;bot3;4;allies;Diamante;208ab3a71b4b0e70;2;axis;eterea last;cheytac_fmj_mp;700;MOD_RIFLE_BULLET;none
+  1:08 K;bot2;3;allies;/dev/urandom;208ab3a71b4b0e70;2;axis;eterea last;cheytac_fmj_mp;700;MOD_RIFLE_BULLET;none
+  1:10 D;bot0;0;allies;/dev/sr0;208ab3a71b4b0e70;2;axis;eterea last;cheytac_fmj_mp;85;MOD_RIFLE_BULLET;torso_lower
+  1:12 D;208ab3a71b4b0e70;2;axis;eterea last;bot0;0;allies;/dev/sr0;coltanaconda_tactical_mp;70;MOD_PISTOL_BULLET;torso_lower
+  1:12 K;208ab3a71b4b0e70;2;axis;eterea last;bot0;0;allies;/dev/sr0;coltanaconda_tactical_mp;70;MOD_PISTOL_BULLET;torso_upper
+  1:29 ShutdownGame:
+  1:29 ------------------------------------------------------------
+  1:29 ------------------------------------------------------------
+  1:29 InitGame
+  1:29 J;bot4;5;Doctor
+  1:29 J;bot3;4;Diamante
+  1:29 J;bot2;3;/dev/urandom
+  1:29 J;208ab3a71b4b0e70;2;eterea last
+  1:29 J;bot1;1;/dev/tty0
+  1:29 J;bot0;0;/dev/sr0
+  2:42 D;bot0;0;allies;/dev/sr0;;-1;world;;none;4;MOD_FALLING;none
+  2:48 D;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/tty0;aa12_fmj_mp;15;MOD_PISTOL_BULLET;right_arm_lower
+  2:48 D;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/tty0;aa12_fmj_mp;15;MOD_PISTOL_BULLET;right_arm_lower
+  2:48 D;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/tty0;aa12_fmj_mp;15;MOD_PISTOL_BULLET;left_foot
+  2:48 D;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/tty0;aa12_fmj_mp;15;MOD_PISTOL_BULLET;right_hand
+  2:48 D;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/tty0;aa12_fmj_mp;15;MOD_PISTOL_BULLET;torso_lower
+  2:49 D;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/tty0;aa12_fmj_mp;15;MOD_HEAD_SHOT;head
+  2:49 K;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/tty0;aa12_fmj_mp;16;MOD_HEAD_SHOT;head
+  3:04 ShutdownGame:
+  3:04 ------------------------------------------------------------
+  3:04 ------------------------------------------------------------
+  3:04 InitGame
+  3:04 J;bot4;5;Doctor
+  3:04 J;bot3;4;Diamante
+  3:04 J;bot2;3;/dev/urandom
+  3:04 J;208ab3a71b4b0e70;2;eterea last
+  3:04 J;bot1;1;/dev/tty0
+  3:04 J;bot0;0;/dev/sr0
+  3:31 D;bot1;1;allies;/dev/tty0;208ab3a71b4b0e70;2;axis;eterea last;cheytac_fmj_mp;30;MOD_RIFLE_BULLET;torso_lower
+  3:31 D;208ab3a71b4b0e70;2;axis;eterea last;bot2;3;allies;/dev/urandom;ump45_xmags_mp;34;MOD_RIFLE_BULLET;left_leg_upper
+  3:34 K;bot0;0;allies;/dev/sr0;208ab3a71b4b0e70;2;axis;eterea last;cheytac_fmj_mp;700;MOD_RIFLE_BULLET;none
+  3:37 D;bot1;1;allies;/dev/tty0;bot1;1;allies;/dev/tty0;concussion_grenade_mp;1;MOD_GRENADE_SPLASH;none
+  3:37 K;bot1;1;allies;/dev/tty0;208ab3a71b4b0e70;2;axis;eterea last;cheytac_fmj_mp;700;MOD_RIFLE_BULLET;none
+  3:38 D;bot3;4;allies;Diamante;bot3;4;allies;Diamante;flash_grenade_mp;1;MOD_GRENADE_SPLASH;none
+  3:42 K;bot3;4;allies;Diamante;208ab3a71b4b0e70;2;axis;eterea last;cheytac_fmj_mp;107;MOD_RIFLE_BULLET;torso_lower
+  3:45 D;208ab3a71b4b0e70;2;axis;eterea last;bot2;3;allies;/dev/urandom;ump45_xmags_mp;35;MOD_RIFLE_BULLET;right_leg_upper
+  3:45 D;208ab3a71b4b0e70;2;axis;eterea last;bot2;3;allies;/dev/urandom;ump45_xmags_mp;35;MOD_RIFLE_BULLET;right_leg_upper
+  3:45 K;208ab3a71b4b0e70;2;axis;eterea last;bot2;3;allies;/dev/urandom;ump45_xmags_mp;35;MOD_RIFLE_BULLET;right_leg_upper
+  4:01 ShutdownGame:
+  4:01 ------------------------------------------------------------
+  4:01 ------------------------------------------------------------
+  4:01 InitGame
+  4:01 J;bot4;5;Doctor
+  4:01 J;bot3;4;Diamante
+  4:01 J;bot2;3;/dev/urandom
+  4:01 J;208ab3a71b4b0e70;2;eterea last
+  4:01 J;bot1;1;/dev/tty0
+  4:01 J;bot0;0;/dev/sr0
+  4:17 D;bot4;5;allies;Doctor;bot4;5;allies;Doctor;flash_grenade_mp;1;MOD_GRENADE_SPLASH;none
+  4:33 D;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/tty0;aa12_fmj_mp;18;MOD_PISTOL_BULLET;torso_upper
+  4:34 D;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/tty0;aa12_fmj_mp;16;MOD_PISTOL_BULLET;right_arm_upper
+  4:34 D;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/tty0;aa12_fmj_mp;19;MOD_PISTOL_BULLET;torso_lower
+  4:34 D;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/tty0;aa12_fmj_mp;18;MOD_PISTOL_BULLET;right_arm_upper
+  4:34 D;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/tty0;aa12_fmj_mp;15;MOD_PISTOL_BULLET;right_arm_upper
+  4:34 K;208ab3a71b4b0e70;2;axis;eterea last;bot1;1;allies;/dev/tty0;aa12_fmj_mp;19;MOD_PISTOL_BULLET;right_arm_upper
+  4:57 ExitLevel: executed
+  4:57 ShutdownGame:
+  4:57 ------------------------------------------------------------
