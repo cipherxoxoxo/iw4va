@@ -1,0 +1,14 @@
+menufile,ui_mp/scriptmenus/callvote.menu
+menufile,ui_mp/scriptmenus/kickplayer.menu
+material,gradient_slow_fadein
+material,specialty_new
+material,animbg_blur_front
+material,shadow_inset
+material,menu_rules_selection_bar
+material,logo_cod2
+material,playercard_short_bg
+material,playercard_bg
+material,server_hardware_header
+material,popup_button_selection_bar_short
+material,specialty_locked
+material,popup_button_selection_bar_flipped
